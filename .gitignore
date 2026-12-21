@@ -1,0 +1,29 @@
+# 构建产物
+node_modules/
+dist/
+build/
+target/
+*.jar
+*.war
+
+# 生成器 / 工具缓存
+.gen-*/
+logs/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 本地备份文件
+*.bak
+*.bak-*
+
+# 环境变量覆盖（本地）
+.env.local
+.env.*.local
