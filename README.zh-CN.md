@@ -1,6 +1,6 @@
-# Agent Fleet Console —— 多智能体编排控制台
+# Agent Fleet Console —— LLM 预算管理与 Agent 舰队管理
 
-> **把 AI Agent 当团队来管理**：舰队编组、任务看板、预算成本、审批治理、运行环境、模型路由、工具注册、编排规则与审计合规，全部收拢到一个可运行的管理后台。
+> **自托管的 LLM 预算管理（LLM budget management）与 Agent 舰队管理（agent fleet management）一体化控制台**：追踪 Agent 成本、执行预算上限、路由模型、治理审批、审计每一次运行——一个开箱即用的可运行管理后台。
 
 [English](README.md) · [功能](#-功能) · [快速开始](#-快速开始) · [架构](#-架构) · [路线图](#-路线图)
 
@@ -8,7 +8,12 @@
 
 ## 为什么做这个
 
-多智能体编排是 2026 年下半年 GitHub 增速最快的方向——orca、Paperclip、t3code、Multica 等项目日均新增上千星。这类系统都需要同一套运营底座：多租户、RBAC、任务队列、配额账单、审批流与审计日志。Agent Fleet Console 就是这套底座，以一个可运行、开箱演示的管理后台交付，数据真实而非随机占位。
+把 AI Agent 跑在生产环境，会遇到两个没人用一个地方解决的问题：
+
+1. **LLM 预算管理**——成本在模型、团队、任务之间失控。你需要预算计划、用量流水、成本记录和告警，在账单到来之前就掌控它。
+2. **Agent 舰队管理**——Agent 散落在各种 harness 和仓库里。你需要一份舰队、成员、角色、能力的统一台账，配上任务分派、审批和审计轨迹。
+
+大多数工具只做其中一半。**Agent Fleet Console 两个都做**，因为预算和舰队本质是同一个问题：*谁* 在 *哪个任务* 上花了 *多少钱*。它以 Spring Boot + Vue 管理后台交付，带真实演示数据，不是占位模板。
 
 ## ✨ 功能
 
@@ -100,4 +105,4 @@ agent_fleet_console/
 
 ---
 
-**关键词**：多智能体编排、Agent 舰队、AI Agent 管理、LLM 成本治理、任务调度、审批流、模型路由、工具注册、MCP Server、Agent 可观测性、管理后台、Spring Boot 3、Vue 3、MyBatis-Plus、代码生成、低代码、开发者工具。
+**关键词**：LLM 预算管理、Agent 舰队管理、LLM 成本治理、Agent 成本看板、AI Agent 管理、多智能体编排、自托管 Agent 后台、预算追踪、模型路由、工具注册、MCP Server、Agent 可观测性、管理后台、Spring Boot 3、Vue 3、MyBatis-Plus、代码生成、低代码、开发者工具。

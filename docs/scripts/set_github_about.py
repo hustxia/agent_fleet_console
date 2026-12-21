@@ -24,19 +24,21 @@ REPO = "hustxia/agent_fleet_console"
 API = "https://api.github.com"
 
 # About 描述：前 160 字符会出现在 GitHub 搜索结果里，关键词前置
+# 主攻长尾词：llm budget management / agent fleet management（当前命中为 0，头部 star < 250）
 DESCRIPTION = (
-    "Multi-agent orchestration console — manage agent fleets, task scheduling, "
-    "budget & LLM cost governance, approvals, model routing and audit compliance. "
-    "Spring Boot 3 + Vue 3 full-stack admin, 11 domains / 39 pages / 39 tables."
+    "Self-hosted LLM budget management & agent fleet management dashboard. "
+    "Track agent cost, enforce budgets, route models, govern approvals and audit "
+    "every run. Spring Boot 3 + Vue 3 admin, 11 domains / 39 pages."
 )
 
 # Topics：GitHub 内部搜索与"相关仓库"推荐的主要入口，最多 20 个
+# 优先长尾精准词，避开 red ocean（agent-orchestration / token-cost 等头部已 10k+）
 TOPICS = [
-    "ai-agent", "multi-agent", "agent-orchestration", "agent-fleet",
-    "llm-ops", "llm-cost", "task-scheduling", "approval-workflow",
-    "model-routing", "tool-registry", "mcp-server", "ai-observability",
-    "admin-dashboard", "spring-boot", "springboot", "vue3", "vite",
-    "element-plus", "mybatis-plus", "developer-tools",
+    "llm-budget-management", "llm-cost-governance", "agent-fleet-management",
+    "agent-cost-dashboard", "agent-fleet", "llm-ops", "llm-cost",
+    "ai-agents", "ai-observability", "model-routing", "tool-registry",
+    "mcp-server", "approval-workflow", "self-hosted", "admin-dashboard",
+    "spring-boot", "vue3", "mybatis-plus", "developer-tools", "ai-agent",
 ]
 
 

@@ -1,6 +1,6 @@
-# Agent Fleet Console
+# Agent Fleet Console — LLM Budget Management & Agent Fleet Management
 
-> **Manage AI agents like a team** — fleet organization, task boards, budget & cost governance, approvals, runtimes, model routing, tool registry, orchestration rules and audit compliance, all in one runnable admin dashboard.
+> **Self-hosted LLM budget management and agent fleet management in one dashboard.** Track agent cost, enforce budget limits, route models, govern approvals and audit every run — a runnable, demo-ready admin console for teams running AI agents in production.
 
 [![CI](https://img.shields.io/github/actions/workflow/status/hustxia/agent_fleet_console/ci.yml?branch=main&style=for-the-badge&logo=githubactions)](https://github.com/hustxia/agent_fleet_console/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
@@ -9,13 +9,18 @@
 [![Vue 3](https://img.shields.io/badge/Vue-3-4FC08D?style=for-the-badge&logo=vue.js)](https://vuejs.org/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=for-the-badge)](CONTRIBUTING.md)
 
-[中文文档](README.zh-CN.md) · [Features](#-features) · [Quick Start](#-quick-start) · [Architecture](#-architecture) · [Roadmap](#-roadmap)
+[中文文档](README.zh-CN.md) · [Why](#-why) · [Features](#-features) · [Quick Start](#-quick-start) · [Architecture](#-architecture) · [Roadmap](#-roadmap)
 
 ---
 
-## Why Agent Fleet Console?
+## 🎯 Why
 
-Multi-agent orchestration is the fastest-growing niche on GitHub in late 2026 — projects like orca, Paperclip, t3code and Multica are gaining thousands of stars per day. These systems all need the same operational backbone: multi-tenancy, RBAC, task queues, quota & billing, approval workflows and audit logs. Agent Fleet Console is that backbone, delivered as a runnable, demo-ready admin system with realistic operational data — not random placeholder text.
+Running AI agents in production creates two problems nobody solves well in one place:
+
+1. **LLM budget management** — costs spiral across models, teams and tasks. You need budget plans, usage ledgers, cost records and alerts before the bill surprises you.
+2. **Agent fleet management** — agents are scattered across harnesses and repos. You need a single registry of fleets, members, roles and capabilities, with task dispatch, approvals and an audit trail.
+
+Most tools pick one side. **Agent Fleet Console does both**, because budget and fleet are the same operational problem: *who* spent *what* on *which* task. It ships as a Spring Boot + Vue admin system with realistic demo data — not a starter template with placeholder rows.
 
 ## ✨ Features
 
@@ -25,7 +30,7 @@ Multi-agent orchestration is the fastest-growing niche on GitHub in late 2026 �
 | --- | ---: | --- |
 | Fleet Management | 4 | Agent fleets, members, roles, capability declarations |
 | Task Scheduling | 5 | Task boards, items, dependencies, dispatch, checkpoints |
-| Budget & Cost | 4 | Budget plans, ledgers, cost records, cost alerts |
+| **Budget & Cost** | 4 | **Budget plans, ledgers, cost records, cost alerts (LLM budget management)** |
 | Approval Governance | 4 | Approval flows, requests, steps, decisions |
 | Runtime Environment | 4 | Run sessions, logs, execution traces, snapshots |
 | Model Routing | 4 | Providers, endpoints, routing rules, usage stats |
@@ -35,13 +40,13 @@ Multi-agent orchestration is the fastest-growing niche on GitHub in late 2026 �
 | Observability | 2 | Daily metrics, alert rules |
 | Audit & Compliance | 2 | Audit logs, compliance checks |
 
-Core data flows: fleet → task → run session; budget → cost → alert; approval → decision; model → route → usage; tool → permission → invocation. Every list page supports filtering, pagination, detail view, create, edit, delete and Excel export. Demo mode is enabled — open the app and a session is issued automatically, no login required.
+Core flows: fleet → task → run session; **budget → cost → alert**; approval → decision; model → route → usage; tool → permission → invocation. Every list page supports filtering, pagination, detail view, create, edit, delete and Excel export. Demo mode is enabled — open the app and a session is issued automatically, no login required.
 
 ## 📸 Screenshots
 
-![Operations overview](docs/images/agentfleet-home.png)
+![Operations overview — cost trends, budget usage and fleet health](docs/images/agentfleet-home.png)
 
-![Task item list](docs/images/agentfleet-af_task_item.png)
+![Task item list — agent fleet management in action](docs/images/agentfleet-af_task_item.png)
 
 ## 🚀 Quick Start
 
@@ -85,7 +90,7 @@ agent_fleet_console/
 
 ## 📊 Demo Data
 
-39 business tables, 248 rows of realistic data built around 4 agent fleets, 11 agent members and 12 engineering/ops/data tasks — cost ledgers, approval decisions, run traces, model usage and compliance checks are linked end to end.
+39 business tables, 248 rows of realistic data built around 4 agent fleets, 11 agent members and 12 engineering/ops/data tasks — budget ledgers, cost records, approval decisions, run traces, model usage and compliance checks are linked end to end.
 
 ## 🗺️ Roadmap
 
@@ -105,4 +110,4 @@ Released under the [MIT License](LICENSE).
 
 ---
 
-**Keywords**: multi-agent orchestration, agent fleet, AI agent management, LLM cost governance, task scheduling, approval workflow, model routing, tool registry, MCP server, agent observability, admin dashboard, Spring Boot 3, Vue 3, MyBatis-Plus, code generation, low-code, developer tools.
+**Keywords**: LLM budget management, agent fleet management, LLM cost governance, agent cost dashboard, AI agent management, multi-agent orchestration, self-hosted agent admin, budget tracker, model routing, tool registry, MCP server, agent observability, admin dashboard, Spring Boot 3, Vue 3, MyBatis-Plus, code generation, low-code, developer tools.
